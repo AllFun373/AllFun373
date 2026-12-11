@@ -2,7 +2,7 @@
 
 # `AllFun`
 
-### `PERSONAL COMPUTER SYSTEM // 1987`
+### `Group 4634 // Alex`
 
 ![System](https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=flat-square&labelColor=09090D)
 ![Mode](https://img.shields.io/badge/MODE-DEVELOPER-9B5DE5?style=flat-square&labelColor=09090D)
@@ -20,7 +20,7 @@
 C:\USER\ALLFUN> whoami
 
 Name:       AllFun
-Role:       Student / Developer / Content Creator
+Role:       Student SUAI / Developer / Content Creator
 Interests:  Programming, Technology, Gaming
 Status:     Learning and building new things...
 ```
